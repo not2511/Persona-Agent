@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-03-02T17:20:44.452612+00:00",
+  "user_input": "I want to speak to a human. This is unacceptable and your app keeps crashing.",
+  "persona_detected": {
+    "persona": "FRUSTRATED_USER",
+    "confidence": 0.9,
+    "reason": "The user expresses frustration with the app crashing and a desire to speak to a human, indicating a lack of technical expertise and dissatisfaction with the service."
+  },
+  "retrieved_chunks": [
+    "APPLICATION CRASHES",
+    "Escalate to human agent if:\n- Customer requests to speak with a human.\n- There is a billing dispute.\n- There is a reported security breach.\n- Repeated unresolved technical failures occur.\n- Customer expresses strong dissatisfaction or legal threat.",
+    "If the application crashes repeatedly:\n- Collect error logs.\n- Record reproduction steps.\n- Confirm software version.\nRepeated crashes should be escalated to technical support."
+  ],
+  "response": "I understand your frustration with the app crashing repeatedly. Unfortunately, I cannot assist you directly, but I will escalate your issue to a human agent who can provide the support you need. Please hold on for a moment while I do that.",
+  "escalated": true,
+  "handoff_summary": "{\n  \"issue_summary\": \"The customer is experiencing repeated crashes with the application and is frustrated with the situation.\",\n  \"attempted_resolution\": \"The agent acknowledged the issue and escalated the customer's request to speak with a human agent for further assistance.\",\n  \"customer_emotional_state\": \"Frustrated\",\n  \"priority\": \"HIGH\"\n}"
+}
